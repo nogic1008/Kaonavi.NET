@@ -21,8 +21,8 @@
     <PackageVersion Include="Portable.System.DateTimeOnly" Version="9.0.2" />
     <PackageVersion Include="Portable.System.DateTimeOnly.Json" Version="9.1.1" />
     <PackageVersion Include="RandomFixtureKit" Version="1.0.1" />
-    <PackageVersion Include="System.Net.Http.Json" Version="11.0.0" />
-    <PackageVersion Include="System.Text.Json" Version="11.0.0" />
+    <PackageVersion Include="System.Net.Http.Json" Version="11.0.1" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
     <PackageVersion Include="TUnit" Version="1.90.1" />
     <PackageVersion Include="TUnit.Mocks" Version="1.90.1" />
     <PackageVersion Include="TUnit.Mocks.Http" Version="1.90.1" />
