@@ -14,7 +14,7 @@
     <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
     <PackageVersion Include="Microsoft.Extensions.Http" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Logging.Console" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.1.0" />
     <PackageVersion Include="Microsoft.Sbom.Targets" Version="4.1.13" />
     <PackageVersion Include="Nogic.ThrowHelperExtensions" Version="2.0.0" />
     <PackageVersion Include="PolySharp" Version="1.17.1" />
