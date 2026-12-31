@@ -78,7 +78,7 @@ jobs:
           --results-directory-layout per-module
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         if: ${{ !cancelled() }}
         with:
           use_oidc: true
